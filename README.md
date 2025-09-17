@@ -23,13 +23,13 @@ This repository contains the separated implementation of the WG-IDENT method for
 
 The method addresses the advection-diffusion equation:
 ```
-u_t = -c(x)u_x + a(x)u_xx
+u_t = -c(x)u_x + c*u_xx
 ```
 
 Where:
 - `u(x,t)` is the solution field
 - `c(x)` is the spatially varying advection coefficient
-- `a(x)` is the spatially varying diffusion coefficient
+- `c` is the constant coefficient of diffusion term 
 
 The weak formulation uses test functions φ(x)p(t) and integration by parts to reduce smoothness requirements.
 
